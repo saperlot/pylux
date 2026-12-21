@@ -22,9 +22,6 @@ from .timers import TIMERS
 from .widgets import CheckBox
 
 BACKUP_DIR = Path.home() / ".pylux" / "backups"
-WRITE_GAP_MS = 200
-VERIFY_DELAY_MS = 500
-VERIFY_ATTEMPTS = 3
 
 ABOUT = (
     "Luxtronic Heatpump Settings\n\n"
@@ -164,61 +161,18 @@ class App(tk.Tk):
 
     def apply(self, changes):
         path = self.backup(quiet=True)
-        pending = iter(changes.items())
-        progress = tk.Toplevel(self)
-        progress.title("Saving changes")
-        progress.transient(self)
-        progress.protocol("WM_DELETE_WINDOW", lambda: None)
-        label = ttk.Label(progress, padding=20, width=36)
-        label.pack()
-        progress.grab_set()
-        error = None
-        lux = None
-
-        # Pace requests so the controller has time to process each write and
-        # let Tk repaint while larger batches are being sent.
-        def step(written=0, attempt=0):
-            nonlocal error
-            try:
-                if written < len(changes):
-                    i, v = next(pending)
-                    lux.store(i, v)
-                    written += 1
-                    if written < len(changes):
-                        label.config(text="Wrote %d of %d values…" % (written, len(changes)))
-                        progress.after(WRITE_GAP_MS, step, written)
-                        return
-                elif attempt:
-                    self.params = lux.parameters()
-                    if attempt >= VERIFY_ATTEMPTS or all(self.params[i] == v for i, v in changes.items()):
-                        progress.destroy()
-                        return
-                label.config(text="Checking values (%d/%d)…" % (attempt + 1, VERIFY_ATTEMPTS))
-                progress.after(VERIFY_DELAY_MS, step, written, attempt + 1)
-            except Exception as ex:
-                error = ex
-                progress.destroy()
-
         try:
             lux = Lux(self.host.get().strip())
-            progress.after(0, step)
-            self.wait_window(progress)
+            for i, v in changes.items():
+                lux.store(i, v)
+            self.params = lux.parameters()
+            lux.close()
         except Exception as ex:
-            error = ex
-            progress.destroy()
-        finally:
-            if lux is not None:
-                lux.close()
-        if error:
-            messagebox.showerror("Write failed", "%s\n\nBackup: %s" % (error, path))
+            messagebox.showerror("Write failed", "%s\n\nBackup: %s" % (ex, path))
             return self.connect()
         bad = [i for i, v in changes.items() if self.params[i] != v]
         if bad:
-            self.status.set("Could not verify %d value(s). Backup: %s" % (len(bad), path))
-            return messagebox.showwarning(
-                "Check values",
-                "These parameters still differ after %d checks: %s" % (VERIFY_ATTEMPTS, bad),
-            )
+            messagebox.showwarning("Check values", "The controller did not keep these parameters: %s" % bad)
         self.status.set("Wrote %d value(s). Backup: %s" % (len(changes), path))
 
 
