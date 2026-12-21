@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Personal data from a real controller: parameter backups and dumps contain serial numbers, the web password
+# and network settings. Never commit these.
+backups/
+backup*.txt
+dump*.txt
+*.dump
+
+# Manufacturer's files and everything decompiled from them (used only by tools/ on your own machine)
+*.jar
+wp/
+src/
+decompiled/
+cfr*.jar
+
+# Screenshots and scratch files
+screenshots-private/
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

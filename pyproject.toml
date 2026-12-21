@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pylux"
+version = "0.1.0"
+description = "Unofficial desktop tools for Luxtronic heat pump controllers: settings, heating curves, timers, live values"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Nico Sachs", email = "saperlot@users.noreply.github.com" }]
+keywords = ["heat pump", "luxtronic", "alpha innotec", "tkinter"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications",
+    "Topic :: Home Automation",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/saperlot/pylux"
+Issues = "https://github.com/saperlot/pylux/issues"
+
+[project.scripts]
+pylux = "pylux.gui:main"
+pylux-cli = "pylux.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pylux*"]
+
+[tool.setuptools.package-data]
+pylux = ["data/*.json"]

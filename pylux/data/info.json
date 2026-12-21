@@ -1,0 +1,1608 @@
+{
+ "entries": [
+  {
+   "section": "Temperatures",
+   "label": "Flow",
+   "calc": 10,
+   "id": "ID_WEB_Temperatur_TVL",
+   "visi": 21,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Target flow",
+   "calc": 189,
+   "id": "ID_WEB_SEC_TVL_Soll",
+   "visi": 317,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Return",
+   "calc": 11,
+   "id": "ID_WEB_Temperatur_TRL",
+   "visi": 22,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Targeted return",
+   "calc": 12,
+   "id": "ID_WEB_Sollwert_TRL_HZ",
+   "visi": 23,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Return external",
+   "calc": 13,
+   "id": "ID_WEB_Temperatur_TRL_ext",
+   "visi": 24,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "hot gas",
+   "calc": 14,
+   "id": "ID_WEB_Temperatur_THG",
+   "visi": 25,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Amb. temp.",
+   "calc": 15,
+   "id": "ID_WEB_Temperatur_TA",
+   "visi": 26,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Average temperature",
+   "calc": 16,
+   "id": "ID_WEB_Mitteltemperatur",
+   "visi": 182,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Act. service water ",
+   "calc": 17,
+   "id": "ID_WEB_Temperatur_TBW",
+   "visi": 27,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "upper DHW",
+   "calc": 229,
+   "id": "ID_WEB_Temp_BW_oben",
+   "visi": 313,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Targ. service water",
+   "calc": 18,
+   "id": "ID_WEB_Einst_BWS_akt",
+   "visi": 28,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Heat source in",
+   "calc": 19,
+   "id": "ID_WEB_Temperatur_TWE",
+   "visi": 29,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Heat Source out",
+   "calc": 20,
+   "id": "ID_WEB_Temperatur_TWA",
+   "visi": 30,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC 1 flow",
+   "calc": 21,
+   "id": "ID_WEB_Temperatur_TFB1",
+   "visi": 31,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC1 target flow",
+   "calc": 22,
+   "id": "ID_WEB_Sollwert_TVL_MK1",
+   "visi": 32,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "room stat.",
+   "calc": 23,
+   "id": "ID_WEB_Temperatur_RFV",
+   "visi": 33,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC 2 flow",
+   "calc": 24,
+   "id": "ID_WEB_Temperatur_TFB2",
+   "visi": 34,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC 2 target flow",
+   "calc": 25,
+   "id": "ID_WEB_Sollwert_TVL_MK2",
+   "visi": 35,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "room stat. MC2",
+   "calc": 142,
+   "id": "ID_WEB_Temperatur_RFV2",
+   "visi": 226,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC 3 flow",
+   "calc": 137,
+   "id": "ID_WEB_Temperatur_TFB3",
+   "visi": 210,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "MC 3 target flow",
+   "calc": 136,
+   "id": "ID_WEB_Sollwert_TVL_MK3",
+   "visi": 211,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "room stat. MC3",
+   "calc": 143,
+   "id": "ID_WEB_Temperatur_RFV3",
+   "visi": 227,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Solar collector",
+   "calc": 26,
+   "id": "ID_WEB_Temperatur_TSK",
+   "visi": 36,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Solar tank",
+   "calc": 27,
+   "id": "ID_WEB_Temperatur_TSS",
+   "visi": 37,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Ext. Energy source",
+   "calc": 28,
+   "id": "ID_WEB_Temperatur_TEE",
+   "visi": 38,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "flow max.",
+   "calc": 244,
+   "id": "ID_WEB_Temperatur_VLMax",
+   "visi": 233,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "supply air temp.",
+   "calc": 159,
+   "id": "ID_WEB_Temp_Lueftung_Zuluft",
+   "visi": 264,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "exhaust air temp.",
+   "calc": 160,
+   "id": "ID_WEB_Temp_Lueftung_Abluft",
+   "visi": 265,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Intake compressor",
+   "calc": 176,
+   "id": "ID_WEB_LIN_ANSAUG_VERDICHTER",
+   "visi": 287,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Intake vapor",
+   "calc": 175,
+   "id": "ID_WEB_LIN_ANSAUG_VERDAMPFER",
+   "visi": 308,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Comp-Heater",
+   "calc": 177,
+   "id": "ID_WEB_LIN_VDH",
+   "visi": 288,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Superheat",
+   "calc": 178,
+   "id": "ID_WEB_LIN_UH",
+   "visi": 289,
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Targeted Superheat",
+   "calc": 179,
+   "id": "ID_WEB_LIN_UH_Soll",
+   "visi": 289,
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "evaporating temp.",
+   "calc": 232,
+   "id": "ID_WEB_LIN_Temp_ND",
+   "visi": 290,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "condensing temp.",
+   "calc": 233,
+   "id": "ID_WEB_LIN_Temp_HD",
+   "visi": 290,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Evap. temp. EVI",
+   "calc": 194,
+   "id": "ID_WEB_SEC_VerdEVI",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Intake EVi",
+   "calc": 195,
+   "id": "ID_WEB_SEC_AnsEVI",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "EVi Superheat",
+   "calc": 196,
+   "id": "ID_WEB_SEC_UEH_EVI",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Target EVI superheat",
+   "calc": 197,
+   "id": "ID_WEB_SEC_UEH_EVI_S",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Condensation temp.",
+   "calc": 198,
+   "id": "ID_WEB_SEC_KondTemp",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Liquid temp before EEV",
+   "calc": 199,
+   "id": "ID_WEB_SEC_FlussigEx",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "Undercooling EEV",
+   "calc": 200,
+   "id": "ID_WEB_SEC_UK_EEV",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "RBE_RT_Ist",
+   "calc": 227,
+   "id": "ID_WEB_RBE_RT_Ist",
+   "visi": 298,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Temperatures",
+   "label": "RBE_RT_Soll",
+   "calc": 228,
+   "id": "ID_WEB_RBE_RT_Soll",
+   "visi": 298,
+   "kind": "num",
+   "factor": 10,
+   "unit": "°C",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "defr/brin/flow",
+   "calc": 29,
+   "id": "ID_WEB_ASDin",
+   "visi": 39,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "sw-therm switch",
+   "calc": 30,
+   "id": "ID_WEB_BWTin",
+   "visi": 40,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "Energy supply company",
+   "calc": 31,
+   "id": "ID_WEB_EVUin",
+   "visi": 41,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "High pressure",
+   "calc": 32,
+   "id": "ID_WEB_HDin",
+   "visi": 42,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "motor protect.",
+   "calc": 33,
+   "id": "ID_WEB_MOTin",
+   "visi": 43,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "Low pressure ",
+   "calc": 34,
+   "id": "ID_WEB_NDin",
+   "visi": 44,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "potent. ext.",
+   "calc": 35,
+   "id": "ID_WEB_PEXin",
+   "visi": 45,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "pool therm.",
+   "calc": 36,
+   "id": "ID_WEB_SWTin",
+   "visi": 46,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "release cooling",
+   "calc": 146,
+   "id": "ID_WEB_FreigabKuehl",
+   "visi": 236,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "Analog In",
+   "calc": 147,
+   "id": "ID_WEB_AnalogIn",
+   "visi": 244,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "AIn2",
+   "calc": 168,
+   "id": "ID_WEB_AnalogIn2",
+   "visi": 268,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "AIn3",
+   "calc": 169,
+   "id": "ID_WEB_AnalogIn3",
+   "visi": 269,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "SAX",
+   "calc": 170,
+   "id": "ID_WEB_SAXin",
+   "visi": 270,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "SPL",
+   "calc": 171,
+   "id": "ID_WEB_SPLin",
+   "visi": 277,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "flow sensor heat source",
+   "calc": 173,
+   "id": "ID_WEB_Durchfluss_WQ",
+   "visi": 286,
+   "kind": "num",
+   "factor": 1,
+   "unit": "l/h",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "High pressure",
+   "calc": 180,
+   "id": "ID_WEB_LIN_HD",
+   "visi": 290,
+   "kind": "num",
+   "factor": 100,
+   "unit": "bar",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "Low pressure ",
+   "calc": 181,
+   "id": "ID_WEB_LIN_ND",
+   "visi": 290,
+   "kind": "num",
+   "factor": 100,
+   "unit": "bar",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "El. Sup. bl. 2",
+   "calc": 185,
+   "id": "ID_WEB_HZIO_EVU2",
+   "visi": 305,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "STB",
+   "calc": 186,
+   "id": "ID_WEB_HZIO_STB",
+   "visi": 305,
+   "kind": "onoff"
+  },
+  {
+   "section": "Input status",
+   "label": "EVI pressure",
+   "calc": 201,
+   "id": "ID_WEB_SEC_EVI_Druck",
+   "visi": 305,
+   "kind": "num",
+   "factor": 100,
+   "unit": "bar",
+   "prec": null
+  },
+  {
+   "section": "Input status",
+   "label": "Inverter voltage",
+   "calc": 202,
+   "id": "ID_WEB_SEC_U_Inv",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "Text_Abtauvwunsch",
+   "calc": 234,
+   "id": "ID_WEB_Abtauwunsch",
+   "visi": 315,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "dv-defrost valve",
+   "calc": 37,
+   "id": "ID_WEB_AVout",
+   "visi": 47,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "DHW pump",
+   "calc": 38,
+   "id": "ID_WEB_BUPout",
+   "visi": 48,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "heat. sys. pump",
+   "calc": 39,
+   "id": "ID_WEB_HUPout",
+   "visi": 50,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 1 open",
+   "calc": 40,
+   "id": "ID_WEB_MA1out",
+   "visi": 51,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 1 close",
+   "calc": 41,
+   "id": "ID_WEB_MZ1out",
+   "visi": 52,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "ventilation",
+   "calc": 42,
+   "id": "ID_WEB_VENout",
+   "visi": 53,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "fan-heats.pump",
+   "calc": 43,
+   "id": "ID_WEB_VBOout",
+   "visi": 54,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "compressor 1",
+   "calc": 44,
+   "id": "ID_WEB_VD1out",
+   "visi": 55,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "compressor 2",
+   "calc": 45,
+   "id": "ID_WEB_VD2out",
+   "visi": 56,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "circulation pump",
+   "calc": 46,
+   "id": "ID_WEB_ZIPout",
+   "visi": 57,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "suppl. pump ",
+   "calc": 47,
+   "id": "ID_WEB_ZUPout",
+   "visi": 58,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "2nd heat gen. 1",
+   "calc": 48,
+   "id": "ID_WEB_ZW1out",
+   "visi": 59,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "2nd heat gen. 2",
+   "calc": 49,
+   "id": "ID_WEB_ZW2SSTout",
+   "visi": 60,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "2nd heat gen. 3",
+   "calc": 50,
+   "id": "ID_WEB_ZW3SSTout",
+   "visi": 61,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "solar pump",
+   "calc": 52,
+   "id": "ID_WEB_SLPout",
+   "visi": 63,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "pool pump",
+   "calc": 53,
+   "id": "ID_WEB_SUPout",
+   "visi": 64,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 2 open",
+   "calc": 55,
+   "id": "ID_WEB_MA2out",
+   "visi": 65,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 2 close",
+   "calc": 54,
+   "id": "ID_WEB_MZ2out",
+   "visi": 66,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "floor heat.pump2",
+   "calc": 51,
+   "id": "ID_WEB_FP2out",
+   "visi": 62,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 3 open",
+   "calc": 139,
+   "id": "ID_WEB_MA3out",
+   "visi": 212,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "mixer 3 close",
+   "calc": 138,
+   "id": "ID_WEB_MZ3out",
+   "visi": 213,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "floor heat.pump3",
+   "calc": 140,
+   "id": "ID_WEB_FP3out",
+   "visi": 225,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "AO1",
+   "calc": 156,
+   "id": "ID_WEB_AnalogOut1",
+   "visi": 246,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "AO2",
+   "calc": 157,
+   "id": "ID_WEB_AnalogOut2",
+   "visi": 247,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "AO3",
+   "calc": 162,
+   "id": "ID_WEB_AnalogOut3",
+   "visi": 266,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "AO4",
+   "calc": 163,
+   "id": "ID_WEB_AnalogOut4",
+   "visi": 267,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "vent. supply air",
+   "calc": 164,
+   "id": "ID_WEB_Out_VZU",
+   "visi": 271,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "vent. exhaust air",
+   "calc": 165,
+   "id": "ID_WEB_Out_VAB",
+   "visi": 272,
+   "kind": "num",
+   "factor": 100,
+   "unit": "V",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "VSK",
+   "calc": 166,
+   "id": "ID_WEB_Out_VSK",
+   "visi": 273,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "FRH",
+   "calc": 167,
+   "id": "ID_WEB_Out_FRH",
+   "visi": 274,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "Comp-Heater",
+   "calc": 182,
+   "id": "ID_WEB_LIN_VDH_out",
+   "visi": 288,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "Freq VD",
+   "calc": 231,
+   "id": "ID_WEB_Freq_VD",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "Hz",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "Freq Soll",
+   "calc": 236,
+   "id": "ID_WEB_Freq_Soll",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "Hz",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "Freq Min",
+   "calc": 237,
+   "id": "ID_WEB_Freq_Min",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "Hz",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "Freq Max",
+   "calc": 238,
+   "id": "ID_WEB_Freq_Max",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "Hz",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "fan-heats.pump",
+   "calc": 183,
+   "id": "ID_WEB_HZIO_PWM",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "%",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "VBO Soll",
+   "calc": 239,
+   "id": "ID_WEB_VBO_Soll",
+   "visi": "always",
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "VBO Ist",
+   "calc": 240,
+   "id": "ID_WEB_VBO_Ist",
+   "visi": "always",
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "HZUP PWM",
+   "calc": 241,
+   "id": "ID_WEB_HZUP_PWM",
+   "visi": "always",
+   "kind": "num",
+   "factor": 1,
+   "unit": "%",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "HZUP Soll",
+   "calc": 242,
+   "id": "ID_WEB_HZUP_Soll",
+   "visi": "always",
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "HZUP Ist",
+   "calc": 243,
+   "id": "ID_WEB_HZUP_Ist",
+   "visi": "always",
+   "kind": "num",
+   "factor": 10,
+   "unit": "K",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "4 way valve",
+   "calc": 192,
+   "id": "ID_WEB_SEC_VWV",
+   "visi": 305,
+   "kind": "onoff"
+  },
+  {
+   "section": "Output status",
+   "label": "Control signal UWP",
+   "calc": 183,
+   "id": "ID_WEB_HZIO_PWM",
+   "visi": 305,
+   "kind": "num",
+   "factor": 10,
+   "unit": "%",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "RPM Ventilator",
+   "calc": 184,
+   "id": "ID_WEB_HZIO_VEN",
+   "visi": 305,
+   "kind": "num",
+   "factor": 1,
+   "unit": "RPM",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "RPM Compressor",
+   "calc": 193,
+   "id": "ID_WEB_SEC_VD",
+   "visi": 305,
+   "kind": "num",
+   "factor": 1,
+   "unit": "RPM",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "EVi opening",
+   "calc": 246,
+   "id": "ID_WEB_SEC_EVi",
+   "visi": 305,
+   "kind": "num",
+   "factor": 100,
+   "unit": "%",
+   "prec": null
+  },
+  {
+   "section": "Output status",
+   "label": "EEV opening",
+   "calc": 247,
+   "id": "ID_WEB_SEC_EEV",
+   "visi": 305,
+   "kind": "num",
+   "factor": 100,
+   "unit": "%",
+   "prec": null
+  },
+  {
+   "section": "Elapsed times",
+   "label": "Heatpump since",
+   "calc": 67,
+   "id": "ID_WEB_Time_WPein_akt",
+   "visi": 67,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "2 hg 1 since",
+   "calc": 68,
+   "id": "ID_WEB_Time_ZWE1_akt",
+   "visi": 68,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "2 hg 2 since",
+   "calc": 69,
+   "id": "ID_WEB_Time_ZWE2_akt",
+   "visi": 69,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "2 hg 3 since",
+   "calc": 248,
+   "id": "ID_WEB_Time_ZWE3_akt",
+   "visi": 70,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "Switch on delay",
+   "calc": 70,
+   "id": "ID_WEB_Timer_EinschVerz",
+   "visi": 71,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "swi c time",
+   "calc": 71,
+   "id": "ID_WEB_Time_SSPAUS_akt",
+   "visi": 72,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "swi c time",
+   "calc": 72,
+   "id": "ID_WEB_Time_SSPEIN_akt",
+   "visi": 72,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "read-CPd",
+   "calc": 73,
+   "id": "ID_WEB_Time_VDStd_akt",
+   "visi": 73,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "HC Add-time",
+   "calc": 74,
+   "id": "ID_WEB_Time_HRM_akt",
+   "visi": 74,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "HC Less-time",
+   "calc": 75,
+   "id": "ID_WEB_Time_HRW_akt",
+   "visi": 75,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "ThDsin. since",
+   "calc": 76,
+   "id": "ID_WEB_Time_LGS_akt",
+   "visi": 76,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "block. ser.wat.",
+   "calc": 77,
+   "id": "ID_WEB_Time_SBW_akt",
+   "visi": 77,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "Defrost",
+   "calc": 141,
+   "id": "ID_WEB_Time_AbtIn",
+   "visi": 219,
+   "kind": "duration"
+  },
+  {
+   "section": "Elapsed times",
+   "label": "lock 2nd cp. hg",
+   "calc": 158,
+   "id": "ID_WEB_Time_Heissgas",
+   "visi": 251,
+   "kind": "duration"
+  },
+  {
+   "section": "Operating hours",
+   "label": "op. h. comp1",
+   "calc": 56,
+   "id": "ID_WEB_Zaehler_BetrZeitVD1",
+   "visi": 78,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "impulses comp. 1",
+   "calc": 57,
+   "id": "ID_WEB_Zaehler_BetrZeitImpVD1",
+   "visi": 79,
+   "kind": "raw"
+  },
+  {
+   "section": "Operating hours",
+   "label": "duration comp. 1",
+   "calc": 56,
+   "id": "ID_WEB_Zaehler_BetrZeitVD1",
+   "visi": 78,
+   "kind": "average",
+   "pulses": 57
+  },
+  {
+   "section": "Operating hours",
+   "label": "op. h. comp 2",
+   "calc": 58,
+   "id": "ID_WEB_Zaehler_BetrZeitVD2",
+   "visi": 81,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "impulses comp. 2",
+   "calc": 59,
+   "id": "ID_WEB_Zaehler_BetrZeitImpVD2",
+   "visi": 82,
+   "kind": "raw"
+  },
+  {
+   "section": "Operating hours",
+   "label": "duration comp. 2",
+   "calc": 58,
+   "id": "ID_WEB_Zaehler_BetrZeitVD2",
+   "visi": 81,
+   "kind": "average",
+   "pulses": 59
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours 2hg1",
+   "calc": 60,
+   "id": "ID_WEB_Zaehler_BetrZeitZWE1",
+   "visi": 84,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours 2hg2",
+   "calc": 61,
+   "id": "ID_WEB_Zaehler_BetrZeitZWE2",
+   "visi": 85,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours 2hg3",
+   "calc": 62,
+   "id": "ID_WEB_Zaehler_BetrZeitZWE3",
+   "visi": 86,
+   "kind": "num",
+   "factor": 7200,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours hp",
+   "calc": 63,
+   "id": "ID_WEB_Zaehler_BetrZeitWP",
+   "visi": 87,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours heat",
+   "calc": 64,
+   "id": "ID_WEB_Zaehler_BetrZeitHz",
+   "visi": 195,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours hw",
+   "calc": 65,
+   "id": "ID_WEB_Zaehler_BetrZeitBW",
+   "visi": 196,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours cool",
+   "calc": 66,
+   "id": "ID_WEB_Zaehler_BetrZeitKue",
+   "visi": 197,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours pool",
+   "calc": 145,
+   "id": "ID_WEB_Zaehler_BetrZeitSW",
+   "visi": 228,
+   "kind": "num",
+   "factor": 7200,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Operating hours",
+   "label": "operation hours solar",
+   "calc": 161,
+   "id": "ID_WEB_Zaehler_BetrZeitSolar",
+   "visi": 248,
+   "kind": "num",
+   "factor": 3600,
+   "unit": "h",
+   "prec": 0
+  },
+  {
+   "section": "Facility status",
+   "label": "type of heat pump",
+   "calc": 78,
+   "id": "ID_WEB_Code_WP_akt",
+   "visi": "always",
+   "kind": "code"
+  },
+  {
+   "section": "Facility status",
+   "label": "software version",
+   "calc": 81,
+   "id": "ID_WEB_SoftStand1",
+   "visi": "always",
+   "kind": "software"
+  },
+  {
+   "section": "Facility status",
+   "label": "bivalent level",
+   "calc": 79,
+   "id": "ID_WEB_BIV_Stufe_akt",
+   "visi": "always",
+   "kind": "raw"
+  },
+  {
+   "section": "Facility status",
+   "label": "operation mode",
+   "calc": 80,
+   "id": "ID_WEB_WP_BZ_akt",
+   "visi": "always",
+   "kind": "state"
+  },
+  {
+   "section": "Facility status",
+   "label": "IP-address",
+   "calc": 91,
+   "id": "ID_WEB_AdresseIP_akt",
+   "visi": "always",
+   "kind": "ip"
+  },
+  {
+   "section": "Facility status",
+   "label": "subnetmask",
+   "calc": 92,
+   "id": "ID_WEB_SubNetMask_akt",
+   "visi": "always",
+   "kind": "ip"
+  },
+  {
+   "section": "Facility status",
+   "label": "broadcast",
+   "calc": 93,
+   "id": "ID_WEB_Add_Broadcast",
+   "visi": "always",
+   "kind": "ip"
+  },
+  {
+   "section": "Facility status",
+   "label": "gateway",
+   "calc": 94,
+   "id": "ID_WEB_Add_StdGateway",
+   "visi": "always",
+   "kind": "ip"
+  },
+  {
+   "section": "Facility status",
+   "label": "comfort board",
+   "calc": 116,
+   "id": "ID_WEB_Comfort_exists",
+   "visi": "always",
+   "kind": "onoff"
+  },
+  {
+   "section": "Facility status",
+   "label": "ventilation board",
+   "calc": 172,
+   "id": "ID_WEB_Compact_exists",
+   "visi": "always",
+   "kind": "onoff"
+  },
+  {
+   "section": "Facility status",
+   "label": "Current capacity",
+   "calc": 188,
+   "id": "ID_WEB_SEC_Qh_Ist",
+   "visi": 305,
+   "kind": "num",
+   "factor": 100,
+   "unit": "kW",
+   "prec": null
+  },
+  {
+   "section": "Facility status",
+   "label": "Capacity demand",
+   "calc": 187,
+   "id": "ID_WEB_SEC_Qh_Soll",
+   "visi": 305,
+   "kind": "num",
+   "factor": 100,
+   "unit": "kW",
+   "prec": null
+  },
+  {
+   "section": "Facility status",
+   "label": "SEC Software",
+   "calc": 190,
+   "id": "ID_WEB_SEC_Software",
+   "visi": 305,
+   "kind": "hex"
+  },
+  {
+   "section": "Facility status",
+   "label": "Compressor frequency",
+   "calc": 231,
+   "id": "ID_WEB_Freq_VD",
+   "visi": 317,
+   "kind": "num",
+   "factor": 1,
+   "unit": "Hz",
+   "prec": null
+  }
+ ],
+ "kodierung": [
+  "KEINE_KODIERUNG",
+  "SW1",
+  "SW2",
+  "WW1",
+  "WW2",
+  "L1I",
+  "L2I",
+  "L1A",
+  "L2A",
+  "KSW",
+  "KLW",
+  "SWC",
+  "LWC",
+  "L2G",
+  "WZS",
+  "L1I407",
+  "L2I407",
+  "L1A407",
+  "L2A407",
+  "L2G407",
+  "LWC407",
+  "L1AREV",
+  "L2AREV",
+  "WWC1",
+  "WWC2",
+  "L2G404",
+  "WZW",
+  "L1S",
+  "L1H",
+  "L2H",
+  "WZWD",
+  "ERC_31",
+  "ERC_32",
+  "ERC_33",
+  "ERC_34",
+  "ERC_35",
+  "ERC_36",
+  "ERC_37",
+  "ERC_38",
+  "ERC_39",
+  "BOOSTER",
+  "LWD_50",
+  "LWD_70",
+  "SW37_45",
+  "SW58_69",
+  "SW29_56",
+  "LWD_50_230",
+  "LWD_70_230",
+  "LWD_90",
+  "LWD_50REV",
+  "LWD_70REV",
+  "LWD_50REV_230",
+  "LWD_70REV_230",
+  "LWD_90REV",
+  "SW291",
+  "LW_SEC",
+  "HMD2",
+  "MSW4",
+  "MSW6",
+  "MSW8",
+  "MSW10",
+  "MSW12",
+  "MSW14",
+  "MSW17",
+  "MSW19",
+  "MSW23",
+  "MSW26",
+  "MSW30",
+  "MSW4S",
+  "MSW6S",
+  "MSW8S",
+  "MSW10S",
+  "MSW12S",
+  "MSW16S",
+  "MSW2_6S",
+  "MSW4_16",
+  "LD2AG",
+  "LWD90V",
+  "MSW3_12",
+  "MSW3_12S",
+  "ANZ_KODIERUNG"
+ ],
+ "states": [
+  "Heating",
+  "DHW",
+  "Swimmingpool",
+  "Energy supply company",
+  "Defrost",
+  "no request",
+  "Ext. Energy source",
+  "Cooling mode"
+ ]
+}

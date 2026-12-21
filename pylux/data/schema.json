@@ -1,0 +1,1763 @@
+[
+ {
+  "panel": "System",
+  "param": 32,
+  "name": "ID_Einst_EvuTyp_akt",
+  "label": "El. sup. blockade",
+  "access": 2,
+  "visi": 119,
+  "kind": "enum",
+  "options": [
+   "no 2hg",
+   "with 2hg"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 33,
+  "name": "ID_Einst_RFVEinb_akt",
+  "label": "room stat.",
+  "access": 16,
+  "visi": 120,
+  "kind": "enum",
+  "options": [
+   "No",
+   "RFV",
+   "RFV-K",
+   "RFV-DK",
+   "RBE",
+   "smart grid",
+   "Smart"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 35,
+  "name": "ID_Einst_HREinb_akt",
+  "label": "Integration",
+  "access": 2,
+  "visi": 121,
+  "kind": "enum",
+  "options": [
+   "Sep. tank",
+   "Return"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 42,
+  "name": "ID_Einst_MK1Typ_akt",
+  "label": "mixing circ 1",
+  "access": 2,
+  "visi": 122,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Discharge",
+   "Charge"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 36,
+  "name": "ID_Einst_ZWE1Art_akt",
+  "label": "2hg1 type",
+  "access": 2,
+  "visi": 124,
+  "kind": "enum",
+  "options": [
+   "No",
+   "El. Rod",
+   "Thermal",
+   "Boiler"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 37,
+  "name": "ID_Einst_ZWE1Fkt_akt",
+  "label": "2hg1 fct.",
+  "access": 2,
+  "visi": 125,
+  "kind": "enum",
+  "options": [
+   "No",
+   "HW a SW",
+   "Heating"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 38,
+  "name": "ID_Einst_ZWE2Art_akt",
+  "label": "2hg2 type",
+  "access": 2,
+  "visi": 126,
+  "kind": "enum",
+  "options": [
+   "No",
+   "El. Rod"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 39,
+  "name": "ID_Einst_ZWE2Fkt_akt",
+  "label": "2hg2 fct.",
+  "access": 2,
+  "visi": 127,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Heating",
+   "SW "
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 86,
+  "name": "ID_Einst_ERRmZWE_akt",
+  "label": "Error",
+  "access": 2,
+  "visi": 130,
+  "kind": "enum",
+  "options": [
+   "with 2hg",
+   "no 2hg",
+   "Heating",
+   "DHW"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 82,
+  "name": "ID_Einst_BWTINP_akt",
+  "label": "service water 1",
+  "access": 1,
+  "visi": 131,
+  "kind": "enum",
+  "options": [
+   "Sensor",
+   "Therm."
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 85,
+  "name": "ID_Einst_BWZIP_akt",
+  "label": "service water 2",
+  "access": 4,
+  "visi": 132,
+  "kind": "enum",
+  "options": [
+   "CP",
+   "h.w.CP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 40,
+  "name": "ID_Einst_BWBer_akt",
+  "label": "service water 3",
+  "access": 2,
+  "visi": 133,
+  "kind": "enum",
+  "options": [
+   "with CP",
+   "wo. CP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 100,
+  "name": "ID_Einst_BWStyp_akt",
+  "label": "service water 4",
+  "access": 4,
+  "visi": 134,
+  "kind": "enum",
+  "options": [
+   "set value",
+   "max value"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 148,
+  "name": "ID_Einst_BwHup_akt",
+  "label": "service water 5",
+  "access": 2,
+  "visi": 135,
+  "kind": "enum",
+  "options": [
+   "wo HSP",
+   "with HSP",
+   "par. HUP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 48,
+  "name": "ID_Einst_BwWpTime_akt",
+  "label": "SW+HP max / runtime to 2hg",
+  "access": 1,
+  "visi": 136,
+  "kind": "num",
+  "min": 0,
+  "max": 80,
+  "step": 5,
+  "factor": 10,
+  "unit": "h"
+ },
+ {
+  "panel": "System",
+  "param": 34,
+  "name": "ID_Einst_AbtZykMax_akt",
+  "label": "Defr cycle max",
+  "access": 4,
+  "visi": 137,
+  "kind": "enum",
+  "options": [
+   "45 min",
+   "60 min",
+   "75 min",
+   "90 min",
+   "120 min",
+   "180 min",
+   "240 min"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 43,
+  "name": "ID_Einst_ABTLuft_akt",
+  "label": "Defrost. Air",
+  "access": 4,
+  "visi": 138,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 45,
+  "name": "ID_Einst_LAbtTime_akt",
+  "label": "Defr. Air max",
+  "access": 4,
+  "visi": 139,
+  "kind": "num",
+  "min": 5,
+  "max": 30,
+  "step": 1,
+  "factor": 1,
+  "unit": "min"
+ },
+ {
+  "panel": "System",
+  "param": 76,
+  "name": "ID_Einst_ABT1_akt",
+  "label": "defrost 1",
+  "access": 8,
+  "visi": 140,
+  "kind": "enum",
+  "options": [
+   "defr. 1",
+   "defr. 2"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 101,
+  "name": "ID_Einst_ABT2_akt",
+  "label": "defrost 2",
+  "access": 8,
+  "visi": 141,
+  "kind": "enum",
+  "options": [
+   "with 1 CP",
+   "with 2 CP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 49,
+  "name": "ID_Einst_Popt_akt",
+  "label": "pump opt.",
+  "access": 1,
+  "visi": 142,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 83,
+  "name": "ID_Einst_ZUPTYP_akt",
+  "label": "addit. Pump",
+  "access": 4,
+  "visi": 143,
+  "kind": "enum",
+  "options": [
+   "suppl. pump ",
+   "CP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 107,
+  "name": "ID_Einst_Zugangscode",
+  "label": "Access",
+  "access": 4,
+  "visi": 144,
+  "kind": "enum",
+  "options": [
+   "fitter",
+   "AS"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 46,
+  "name": "ID_Einst_ASDTyp_akt",
+  "label": "brine pres/flow",
+  "access": 4,
+  "visi": 145,
+  "kind": "enum",
+  "options": [
+   "No",
+   "flow",
+   "Brine pres",
+   "pow.suppl.",
+   "pow.+ flow"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 102,
+  "name": "ID_Einst_UeVd_akt",
+  "label": "control CP",
+  "access": 4,
+  "visi": 146,
+  "kind": "enum",
+  "options": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 103,
+  "name": "ID_Einst_RTyp_akt",
+  "label": "setting hc",
+  "access": 1,
+  "visi": 147,
+  "kind": "enum",
+  "options": [
+   "set. AT",
+   "fixed Tp",
+   "Analog In"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 120,
+  "name": "ID_Einst_RTypMK1_akt",
+  "label": "setting mc 1",
+  "access": 1,
+  "visi": 148,
+  "kind": "enum",
+  "options": [
+   "set. AT",
+   "fixed Tp"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 104,
+  "name": "ID_Einst_AhpM_akt",
+  "label": "screed heating",
+  "access": 1,
+  "visi": 151,
+  "kind": "enum",
+  "options": [
+   "w. mixer",
+   "wo. Mixer"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 114,
+  "name": "ID_Einst_Anode_akt",
+  "label": "El. Anode",
+  "access": 4,
+  "visi": 152,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 699,
+  "name": "ID_Einst_Heizgrenze",
+  "label": "heating limit",
+  "access": 1,
+  "visi": 160,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 762,
+  "name": "ID_Einst_ParBetr_akt",
+  "label": "parall. operation",
+  "access": 2,
+  "visi": 204,
+  "kind": "enum",
+  "options": [
+   "No",
+   "slave",
+   "master"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 860,
+  "name": "ID_Einst_Fernwartung_akt",
+  "label": "remote maintenance",
+  "access": 1,
+  "visi": 231,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 864,
+  "name": "ID_Einst_Popt_Nachlauf_akt",
+  "label": "pump optim. Time",
+  "access": 1,
+  "visi": 235,
+  "kind": "num",
+  "min": 5,
+  "max": 180,
+  "step": 5,
+  "factor": 1,
+  "unit": "min"
+ },
+ {
+  "panel": "System",
+  "param": 885,
+  "name": "ID_Einst_Vorlauf_VBO_akt",
+  "label": "time pump flow",
+  "access": 2,
+  "visi": 253,
+  "kind": "num",
+  "min": 1,
+  "max": 5,
+  "step": 1,
+  "factor": 1,
+  "unit": "min"
+ },
+ {
+  "panel": "System",
+  "param": 891,
+  "name": "ID_Einst_AbtZykMin_akt",
+  "label": "min defrost cycle",
+  "access": 8,
+  "visi": 257,
+  "kind": "enum",
+  "options": [
+   "45 min",
+   "60 min",
+   "75 min",
+   "90 min",
+   "120 min",
+   "180 min",
+   "240 min"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 892,
+  "name": "ID_Einst_VD2_Zeit_Min_akt",
+  "label": "time 2.CP short",
+  "access": 2,
+  "visi": 258,
+  "kind": "num",
+  "min": 5,
+  "max": 20,
+  "step": 1,
+  "factor": 1,
+  "unit": "min"
+ },
+ {
+  "panel": "System",
+  "param": 970,
+  "name": "ID_SysEin_Meldung_TDI",
+  "label": "TDI Message",
+  "access": 2,
+  "visi": "always",
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 975,
+  "name": "ID_Einst_Medium_Waermequelle",
+  "label": "heat source",
+  "access": 4,
+  "visi": 293,
+  "kind": "enum",
+  "options": [
+   "Brine",
+   "water",
+   "No",
+   "wat./brine"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 977,
+  "name": "ID_Einst_Multispeicher_akt",
+  "label": "multifunction tank",
+  "access": 1,
+  "visi": 294,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 992,
+  "name": "ID_Einst_Freigabe_Zeit_ZWE",
+  "label": "release 2hg",
+  "access": 2,
+  "visi": 300,
+  "kind": "num",
+  "min": 20,
+  "max": 120,
+  "step": 5,
+  "factor": 1,
+  "unit": "min"
+ },
+ {
+  "panel": "System",
+  "param": 994,
+  "name": "ID_Einst_Warmwasser_Nachheizung",
+  "label": "aux. heat. hot water",
+  "access": 1,
+  "visi": 1,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1020,
+  "name": "ID_Einst_WW_Nachheizung_max",
+  "label": "aux.serv.water max",
+  "access": 2,
+  "visi": 1,
+  "kind": "enum",
+  "options": [
+   "1.0h",
+   "1.5h",
+   "2.0h",
+   "2.5h",
+   "3.0h",
+   "3.5h",
+   "4.0h",
+   "4.5h",
+   "5.0h",
+   "5.5h",
+   "6.0h",
+   "6.5h",
+   "7.0h",
+   "7.5h",
+   "8.0h",
+   "8.5h",
+   "9.0h",
+   "9.5h",
+   "10.0h"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1025,
+  "name": "ID_Einst_Leistung_ZWE",
+  "label": "power 2hg",
+  "access": 2,
+  "visi": 311,
+  "kind": "num",
+  "min": 5,
+  "max": 90,
+  "step": 5,
+  "factor": 10,
+  "unit": "kW"
+ },
+ {
+  "panel": "System",
+  "param": 1030,
+  "name": "ID_Einst_SmartGrid",
+  "label": "smart grid",
+  "access": 4,
+  "visi": 316,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1046,
+  "name": "ID_Einst_SWHUP",
+  "label": "Swimmingpool",
+  "access": 2,
+  "visi": 153,
+  "kind": "enum",
+  "options": [
+   "wo HSP",
+   "with HSP",
+   "par. HUP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1048,
+  "name": "ID_Einst_MK1_Regelung",
+  "label": "setting mc 1",
+  "access": 1,
+  "visi": 148,
+  "kind": "enum",
+  "options": [
+   "fast",
+   "medium",
+   "slow"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1049,
+  "name": "ID_Einst_MK2_Regelung",
+  "label": "setting mc 2",
+  "access": 1,
+  "visi": 149,
+  "kind": "enum",
+  "options": [
+   "fast",
+   "medium",
+   "slow"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 1050,
+  "name": "ID_Einst_MK3_Regelung",
+  "label": "setting mc3",
+  "access": 1,
+  "visi": 214,
+  "kind": "enum",
+  "options": [
+   "fast",
+   "medium",
+   "slow"
+  ],
+  "ambiguous": true
+ },
+ {
+  "panel": "System",
+  "param": 1050,
+  "name": "ID_Einst_MK3_Regelung",
+  "label": "defrosting with dhw",
+  "access": 16,
+  "visi": 321,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ],
+  "ambiguous": true
+ },
+ {
+  "panel": "System",
+  "param": 130,
+  "name": "ID_Einst_MK2Typ_akt",
+  "label": "mixing circ 2",
+  "access": 1,
+  "visi": 123,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Discharge",
+   "Charge",
+   "Cool",
+   "HW+Cool"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 780,
+  "name": "ID_Einst_MK3Typ_akt",
+  "label": "mixing circuit 3",
+  "access": 1,
+  "visi": 208,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Discharge",
+   null,
+   null,
+   "HW+Cool"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 121,
+  "name": "ID_Einst_RTypMK2_akt",
+  "label": "setting mc 2",
+  "access": 1,
+  "visi": 149,
+  "kind": "enum",
+  "options": [
+   "set. AT",
+   "fixed Tp"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 781,
+  "name": "ID_Einst_RTypMK3_akt",
+  "label": "setting mc3",
+  "access": 1,
+  "visi": 214,
+  "kind": "enum",
+  "options": [
+   "set. AT",
+   "fixed Tp"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 127,
+  "name": "ID_Einst_ZWE3Art_akt",
+  "label": "2hg3 type",
+  "access": 2,
+  "visi": 128,
+  "kind": "enum",
+  "options": [
+   "No",
+   null,
+   "Boiler"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 128,
+  "name": "ID_Einst_ZWE3Fkt_akt",
+  "label": "2hg3 fct.",
+  "access": 2,
+  "visi": 129,
+  "kind": "enum",
+  "options": [
+   "No",
+   "HW a SW",
+   "SW "
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 131,
+  "name": "ID_Einst_KuTyp_akt",
+  "label": "Cooling",
+  "access": 1,
+  "visi": 150,
+  "kind": "enum",
+  "options": [
+   "fixed Tp",
+   "set. AT"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 137,
+  "name": "ID_Einst_SwbBer_akt",
+  "label": "sw.pool prep.",
+  "access": 2,
+  "visi": 153,
+  "kind": "enum",
+  "options": [
+   "with CP",
+   "wo. CP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 139,
+  "name": "ID_Einst_MinSwan_Time_akt",
+  "label": "sw.pool min.",
+  "access": 1,
+  "visi": 154,
+  "kind": "num",
+  "min": 0,
+  "max": 50,
+  "step": 5,
+  "factor": 10,
+  "unit": "h"
+ },
+ {
+  "panel": "System",
+  "param": 881,
+  "name": "ID_Einst_Solar_akt",
+  "label": "Solar control",
+  "access": 1,
+  "visi": "always",
+  "kind": "enum",
+  "options": [
+   "temp. Diff.",
+   "standard",
+   "solar-HP"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 884,
+  "name": "ID_Einst_Akt_Kuehlung_akt",
+  "label": "active cooling",
+  "access": 2,
+  "visi": 252,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 869,
+  "name": "ID_Einst_Effizienzpumpe_akt",
+  "label": "efficiency pump",
+  "access": 1,
+  "visi": 239,
+  "kind": "enum",
+  "options": [
+   "No",
+   "Yes"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 870,
+  "name": "ID_Einst_Waermemenge_akt",
+  "label": "heat quantity",
+  "access": 1,
+  "visi": 240,
+  "kind": "enum",
+  "options": [
+   null,
+   "V 5-100",
+   "V 10-200",
+   "V 20-400",
+   "V 2-40"
+  ]
+ },
+ {
+  "panel": "System",
+  "param": 971,
+  "name": "ID_SysEin_Typ_WZW",
+  "label": "type of heat pump",
+  "access": 4,
+  "visi": 280,
+  "kind": "enum",
+  "options": [
+   "3 kW",
+   "4,5 kW",
+   "6 kW",
+   "8 kW",
+   "10 kW"
+  ]
+ },
+ {
+  "panel": "Temperatures",
+  "param": 87,
+  "name": "ID_Einst_TRBegr_akt",
+  "label": "Limit return",
+  "access": 2,
+  "visi": 92,
+  "kind": "num",
+  "min": 350,
+  "max": 700,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 88,
+  "name": "ID_Einst_HRHyst_akt",
+  "label": "Hysteres HC",
+  "access": 2,
+  "visi": 93,
+  "kind": "num",
+  "min": 5,
+  "max": 30,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 89,
+  "name": "ID_Einst_TRErhmax_akt",
+  "label": "RTincr.e max",
+  "access": 4,
+  "visi": 94,
+  "kind": "num",
+  "min": 10,
+  "max": 100,
+  "step": 10,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 95,
+  "name": "ID_Einst_FRGT2VD_akt",
+  "label": "release 2 CP",
+  "access": 2,
+  "visi": 95,
+  "kind": "num",
+  "min": -100,
+  "max": 200,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 90,
+  "name": "ID_Einst_ZWEFreig_akt",
+  "label": "release 2hg",
+  "access": 2,
+  "visi": 96,
+  "kind": "num",
+  "min": -200,
+  "max": 200,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 44,
+  "name": "ID_Einst_TLAbt_akt",
+  "label": "Tp-defr. Air",
+  "access": 4,
+  "visi": 97,
+  "kind": "num",
+  "min": 0,
+  "max": 200,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 47,
+  "name": "ID_Einst_LGST_akt",
+  "label": "TVth.disinf2",
+  "access": 1,
+  "visi": 98,
+  "kind": "num",
+  "min": 500,
+  "max": 700,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 74,
+  "name": "ID_Einst_BWS_Hyst_akt",
+  "label": "hysteres.SW",
+  "access": 2,
+  "visi": 99,
+  "kind": "num",
+  "min": 10,
+  "max": 300,
+  "step": 10,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 96,
+  "name": "ID_Einst_TV2VDBW_akt",
+  "label": "flow 2.CP SW",
+  "access": 2,
+  "visi": 100,
+  "kind": "num",
+  "min": 100,
+  "max": 700,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 91,
+  "name": "ID_Einst_TAmax_akt",
+  "label": "T-outd.max.",
+  "access": 4,
+  "visi": 101,
+  "kind": "num",
+  "min": 200,
+  "max": 450,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 92,
+  "name": "ID_Einst_TAmin_akt",
+  "label": "T-outd.min.",
+  "access": 2,
+  "visi": 102,
+  "kind": "num",
+  "min": -200,
+  "max": 100,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 94,
+  "name": "ID_Einst_THGmax_akt",
+  "label": "T-HG max",
+  "access": 8,
+  "visi": 104,
+  "kind": "num",
+  "min": 1000,
+  "max": 1500,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 98,
+  "name": "ID_Einst_TAbtEnd_akt",
+  "label": "T-def.airend",
+  "access": 4,
+  "visi": 105,
+  "kind": "num",
+  "min": 20,
+  "max": 240,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 111,
+  "name": "ID_Einst_TAbsMin_akt",
+  "label": "lowering to",
+  "access": 1,
+  "visi": 106,
+  "kind": "num",
+  "min": -200,
+  "max": 100,
+  "step": 5,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 149,
+  "name": "ID_Einst_TVLmax_akt",
+  "label": "flow max.",
+  "access": 4,
+  "visi": 107,
+  "kind": "num",
+  "min": 350,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 691,
+  "name": "ID_Einst_Vorl_max_MK1",
+  "label": "flow max. MC1",
+  "access": 1,
+  "visi": 114,
+  "kind": "num",
+  "min": 250,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 862,
+  "name": "ID_Einst_TA_EG_akt",
+  "label": "TA_EG",
+  "access": 4,
+  "visi": 233,
+  "kind": "num",
+  "min": -200,
+  "max": 50,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 863,
+  "name": "ID_Einst_TVLmax_EG_akt",
+  "label": "flow limit of applic.",
+  "access": 4,
+  "visi": 234,
+  "kind": "num",
+  "min": 350,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 893,
+  "name": "ID_Einst_Hysterese_HR_verkuerzt_akt",
+  "label": "hysteresis 2.CP short",
+  "access": 2,
+  "visi": 259,
+  "kind": "num",
+  "min": 5,
+  "max": 60,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 973,
+  "name": "ID_Einst_BW_max",
+  "label": "service water max ",
+  "access": 2,
+  "visi": 1,
+  "kind": "num",
+  "min": 300,
+  "max": 650,
+  "step": 5,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 979,
+  "name": "ID_Einst_Minimale_Ruecklaufsolltemperatur",
+  "label": "min.systemtemp.",
+  "access": 1,
+  "visi": 295,
+  "kind": "num",
+  "min": 150,
+  "max": 300,
+  "step": 5,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 993,
+  "name": "ID_Einst_min_VL_Kuehl",
+  "label": "min. flow cooling",
+  "access": 2,
+  "visi": 301,
+  "kind": "num",
+  "min": 50,
+  "max": 250,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 986,
+  "name": "ID_SEC_Abtauendtemperatur",
+  "label": "Defrost end temperature",
+  "access": 2,
+  "visi": 305,
+  "kind": "num",
+  "min": 350,
+  "max": 450,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1072,
+  "name": "ID_Einst_MinVLMK1",
+  "label": " 1",
+  "access": 2,
+  "visi": 5,
+  "kind": "num",
+  "min": 200,
+  "max": 400,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1075,
+  "name": "ID_Einst_MaxVLMK1",
+  "label": " 1",
+  "access": 2,
+  "visi": 5,
+  "kind": "num",
+  "min": 250,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1073,
+  "name": "ID_Einst_MinVLMK2",
+  "label": " 2",
+  "access": 2,
+  "visi": 6,
+  "kind": "num",
+  "min": 200,
+  "max": 400,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1076,
+  "name": "ID_Einst_MaxVLMK2",
+  "label": " 2",
+  "access": 2,
+  "visi": 6,
+  "kind": "num",
+  "min": 250,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1074,
+  "name": "ID_Einst_MinVLMK3",
+  "label": " 3",
+  "access": 2,
+  "visi": 209,
+  "kind": "num",
+  "min": 200,
+  "max": 400,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 1077,
+  "name": "ID_Einst_MaxVLMK3",
+  "label": " 3",
+  "access": 2,
+  "visi": 209,
+  "kind": "num",
+  "min": 250,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 122,
+  "name": "ID_Einst_TDC_Ein_akt",
+  "label": "T-Diff. ON",
+  "access": 1,
+  "visi": 108,
+  "kind": "num",
+  "min": 20,
+  "max": 150,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 123,
+  "name": "ID_Einst_TDC_Aus_akt",
+  "label": "T-Diff. OFF",
+  "access": 1,
+  "visi": 109,
+  "kind": "num",
+  "min": 5,
+  "max": 100,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 124,
+  "name": "ID_Einst_TDC_Max_akt",
+  "label": "T-Diff. Max",
+  "access": 1,
+  "visi": 110,
+  "kind": "num",
+  "min": 200,
+  "max": 900,
+  "step": 10,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 125,
+  "name": "ID_Einst_HysHzExEn_akt",
+  "label": "TEE heating",
+  "access": 1,
+  "visi": 111,
+  "kind": "num",
+  "min": 10,
+  "max": 150,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 126,
+  "name": "ID_Einst_HysBwExEn_akt",
+  "label": "TEE DHW",
+  "access": 1,
+  "visi": 112,
+  "kind": "num",
+  "min": 10,
+  "max": 150,
+  "step": 5,
+  "factor": 10,
+  "unit": "K"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 138,
+  "name": "ID_Einst_TV2VDSWB_akt",
+  "label": "Flow 2. CP SP",
+  "access": 2,
+  "visi": 113,
+  "kind": "num",
+  "min": 100,
+  "max": 700,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Temperatures",
+  "param": 692,
+  "name": "ID_Einst_Vorl_max_MK2",
+  "label": "flow max. MC2",
+  "access": 1,
+  "visi": 115,
+  "kind": "num",
+  "min": 250,
+  "max": 750,
+  "step": 10,
+  "factor": 10,
+  "unit": "°C"
+ },
+ {
+  "panel": "Ventilation",
+  "param": 969,
+  "name": "ID_Einst_Lueftungsstufen",
+  "label": "Ventilation",
+  "access": 1,
+  "visi": 278,
+  "kind": "enum",
+  "options": [
+   "300 m\\u00b3/h",
+   "400 m\\u00b3/h"
+  ]
+ },
+ {
+  "panel": "Ventilation",
+  "param": 960,
+  "name": "ID_Einst_Luf_Feuchteschutz_akt",
+  "label": "moisture proofing",
+  "access": 1,
+  "visi": 4,
+  "kind": "num",
+  "min": 50,
+  "max": 300,
+  "step": 10,
+  "factor": 1,
+  "unit": "m³/h",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 960,
+  "name": "ID_Einst_Luf_Feuchteschutz_akt",
+  "label": "moisture proofing",
+  "access": 2,
+  "visi": 4,
+  "kind": "num",
+  "min": -50,
+  "max": 50,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 961,
+  "name": "ID_Einst_Luf_Reduziert_akt",
+  "label": "reduced",
+  "access": 1,
+  "visi": 4,
+  "kind": "num",
+  "min": 50,
+  "max": 300,
+  "step": 10,
+  "factor": 1,
+  "unit": "m³/h",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 961,
+  "name": "ID_Einst_Luf_Reduziert_akt",
+  "label": "reduced",
+  "access": 2,
+  "visi": 4,
+  "kind": "num",
+  "min": -50,
+  "max": 50,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 962,
+  "name": "ID_Einst_Luf_Nennlueftung_akt",
+  "label": "nominal rating",
+  "access": 1,
+  "visi": 4,
+  "kind": "num",
+  "min": 50,
+  "max": 300,
+  "step": 10,
+  "factor": 1,
+  "unit": "m³/h",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 962,
+  "name": "ID_Einst_Luf_Nennlueftung_akt",
+  "label": "nominal rating",
+  "access": 2,
+  "visi": 4,
+  "kind": "num",
+  "min": -50,
+  "max": 50,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 963,
+  "name": "ID_Einst_Luf_Intensivlueftung_akt",
+  "label": "intensive ventilation",
+  "access": 1,
+  "visi": 4,
+  "kind": "num",
+  "min": 50,
+  "max": 300,
+  "step": 10,
+  "factor": 1,
+  "unit": "m³/h",
+  "ambiguous": true
+ },
+ {
+  "panel": "Ventilation",
+  "param": 963,
+  "name": "ID_Einst_Luf_Intensivlueftung_akt",
+  "label": "intensive ventilation",
+  "access": 2,
+  "visi": 4,
+  "kind": "num",
+  "min": -50,
+  "max": 50,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1031,
+  "name": "ID_Einst_P155_HDS",
+  "label": "heat distrib. sys",
+  "access": 2,
+  "visi": "always",
+  "kind": "enum",
+  "options": [
+   null,
+   "radiator",
+   "floor heat"
+  ]
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1033,
+  "name": "ID_Einst_P155_PumpHeatCtrl",
+  "label": "control heating",
+  "access": 2,
+  "visi": 0,
+  "kind": "enum",
+  "options": [
+   "Manual",
+   "Auto"
+  ]
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1034,
+  "name": "ID_Einst_P155_PumpDHWCtrl",
+  "label": "control dhw",
+  "access": 2,
+  "visi": 1,
+  "kind": "enum",
+  "options": [
+   "Manual",
+   "Auto"
+  ]
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1036,
+  "name": "ID_Einst_P155_PumpPoolCtrl",
+  "label": "control swimm. pool",
+  "access": 2,
+  "visi": 2,
+  "kind": "enum",
+  "options": [
+   "Manual",
+   "Auto"
+  ]
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1038,
+  "name": "ID_Einst_P155_PumpCool_RPM",
+  "label": "output cooling",
+  "access": 2,
+  "visi": 3,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%"
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1039,
+  "name": "ID_Einst_P155_PumpVBOCtrl",
+  "label": "control VBO",
+  "access": 2,
+  "visi": "always",
+  "kind": "enum",
+  "options": [
+   "Manual",
+   "Auto"
+  ]
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1040,
+  "name": "ID_Einst_P155_PumpVBO_RPM_C",
+  "label": "output VBO (cooling)",
+  "access": 2,
+  "visi": 3,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%"
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 867,
+  "name": "ID_Einst_Effizienzpumpe_Nominal_akt",
+  "label": "output heat. nom.",
+  "access": 2,
+  "visi": 0,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 867,
+  "name": "ID_Einst_Effizienzpumpe_Nominal_akt",
+  "label": "eff.pump nom.",
+  "access": 2,
+  "visi": 237,
+  "kind": "num",
+  "min": 10,
+  "max": 1000,
+  "step": 25,
+  "fmt": "eff",
+  "factor": 100,
+  "unit": "V",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 868,
+  "name": "ID_Einst_Effizienzpumpe_Minimal_akt",
+  "label": "output heat. min.",
+  "access": 2,
+  "visi": 0,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 868,
+  "name": "ID_Einst_Effizienzpumpe_Minimal_akt",
+  "label": "eff.pump min.",
+  "access": 2,
+  "visi": 238,
+  "kind": "num",
+  "min": 10,
+  "max": 1000,
+  "step": 25,
+  "fmt": "eff",
+  "factor": 100,
+  "unit": "V",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1035,
+  "name": "ID_Einst_P155_PumpDHW_RPM",
+  "label": "output dhw.",
+  "access": 2,
+  "visi": 1,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%"
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1037,
+  "name": "ID_Einst_P155_PumpPool_RPM",
+  "label": "output swimm. pool",
+  "access": 2,
+  "visi": 2,
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%"
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1006,
+  "name": "ID_Einst_Effizienzpumpe_Nominal_2",
+  "label": "output VBO",
+  "access": 2,
+  "visi": "always",
+  "kind": "num",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "factor": 1,
+  "unit": "%",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 1006,
+  "name": "ID_Einst_Effizienzpumpe_Nominal_2",
+  "label": "fan-heats.pump",
+  "access": 2,
+  "visi": 237,
+  "kind": "num",
+  "min": 10,
+  "max": 100,
+  "step": 5,
+  "fmt": "eff",
+  "factor": 100,
+  "unit": "V",
+  "ambiguous": true
+ },
+ {
+  "panel": "Heat meter / efficiency pump",
+  "param": 987,
+  "name": "ID_Einst_Min_RPM_BW",
+  "label": "RPM min.",
+  "access": 2,
+  "visi": 305,
+  "kind": "num",
+  "min": 100,
+  "max": 1000,
+  "step": 10,
+  "factor": 10,
+  "unit": "%"
+ }
+]
