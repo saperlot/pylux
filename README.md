@@ -22,6 +22,30 @@ It talks to the controller directly over the network. No cloud, no relay server,
 * **Command line:** dump everything with names, back up and compare parameters, change one parameter.
 * **Built-in fake controller** to try everything without hardware.
 
+## Screenshots
+
+Taken against a real controller, in read-only mode.
+
+**Overview:** key values, what is running, system information and a trend.
+
+![Overview](docs/screenshots/overview.png)
+
+**Live:** every measurement the applet shows, with a history chart for the selected one.
+
+![Live values](docs/screenshots/live.png)
+
+**Heating curves:** end point, foot point, night lowering and the heating limit, with the curve and the live setpoint.
+
+![Heating curves](docs/screenshots/heating-curves.png)
+
+**Timers:** weekly schedules with a 24-hour bar (hot water: red hours are blocked).
+
+![Hot water timer](docs/screenshots/timers.png)
+
+**Settings:** the applet's generic settings with their ranges, units and parameter numbers.
+
+![Settings](docs/screenshots/settings.png)
+
 ## Requirements
 
 * Python 3.8 or newer with `tkinter` (on Debian / Ubuntu: `sudo apt install python3-tk`)
